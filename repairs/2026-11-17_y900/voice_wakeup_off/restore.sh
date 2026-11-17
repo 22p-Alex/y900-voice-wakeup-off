@@ -13,7 +13,7 @@ USER_ID=0
 pm path --user "$USER_ID" "$PACKAGE" >/dev/null
 pm default-state --user "$USER_ID" "$PACKAGE"
 
-STATE=$(dumpsys package "$PACKAGE" | grep -m 1 'User 0:')
+STATE=$(dumpsys package "$PACKAGE" | /data/adb/ksu/bin/busybox awk '/User 0:/ && !found { print; found=1 }')
 case "$STATE" in
     *' enabled=0 '*) printf '%s\n' "$STATE" ;;
     *) echo 'Package did not return to default enabled state.' >&2; exit 1 ;;

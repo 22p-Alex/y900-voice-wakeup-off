@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "started_cst": "2026-11-17T11:41:48.764931+08:00",
+    "ended_cst": "2026-11-17T11:42:09.217711+08:00",
+    "rc": 0
+  },
+  "cpu_elapsed_s": 20.139999999999873,
+  "process_elapsed_s": 20.144999999999982,
+  "overall_busy_pct": 7.609238451935081,
+  "equivalent_busy_cores": 0.6052631578947407,
+  "old_voice_pid_present": [
+    false,
+    false
+  ],
+  "voice_names_found": [],
+  "top_processes": [
+    {
+      "pid": 22690,
+      "name": ".oplus.dmp:main",
+      "single_core_pct": 9.282700421940937
+    },
+    {
+      "pid": 26049,
+      "name": "om.goodnotesapp",
+      "single_core_pct": 7.793497145693728
+    },
+    {
+      "pid": 2686,
+      "name": "system_server",
+      "single_core_pct": 6.304293869446519
+    },
+    {
+      "pid": 3018,
+      "name": "cnss_diag",
+      "single_core_pct": 2.2834450235790538
+    },
+    {
+      "pid": 3575,
+      "name": "main",
+      "single_core_pct": 2.084884586746093
+    },
+    {
+      "pid": 2167,
+      "name": "surfaceflinger",
+      "single_core_pct": 1.6877637130801704
+    },
+    {
+      "pid": 8319,
+      "name": "kworker/u19:0-hal_register_write_wq",
+      "single_core_pct": 1.3899230578307284
+    },
+    {
+      "pid": 1039,
+      "name": "logd",
+      "single_core_pct": 1.340282948622488
+    },
+    {
+      "pid": 1898,
+      "name": "Binder:netd",
+      "single_core_pct": 1.0920824025812867
+    },
+    {
+      "pid": 5237,
+      "name": "droid.bluetooth",
+      "single_core_pct": 0.8438818565400852
+    }
+  ],
+  "package_state": "disabled-user (enabled=3), stopped=true",
+  "active_recordings": 0,
+  "partial_wake_locks": 0,
+  "active_voice_services": 0
+}

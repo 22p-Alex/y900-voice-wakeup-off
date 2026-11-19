@@ -1,0 +1,9 @@
+
+
+# Local raw evidence and generated artifacts
+.DS_Store
+.tools/
+__pycache__/
+*.pyc
+diagnostics/**/*.txt
+diagnostics/**/*.stderr
